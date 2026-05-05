@@ -4,6 +4,9 @@
 /node_modules
 /.pnp
 .pnp.js
+.history/
+node_modules/
+.next/
 
 # testing
 /coverage
